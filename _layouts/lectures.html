@@ -39,6 +39,7 @@ layout: page
                         <div>
                             <h2>Week {{ item.week }}: {{ item.title }}</h2>
                             <p>{{ item.date | date: "%Y-%m-%d"}}</p>
+                            {% if item.lecturer %}<p>{% for person in item.lecturer %}{{ person.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
                         </div>
                         <span>View lecture</span>
                     </div>

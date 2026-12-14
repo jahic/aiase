@@ -1,5 +1,6 @@
 # AI Augmented Software Engineering
 
+**Principal lecturers:** [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/), [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)  
 **Taken by:** MPhil ACS, Part III  
 **Code:** L174  
 **Term:** Lent  

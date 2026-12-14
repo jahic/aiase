@@ -1,0 +1,8 @@
+{%- comment -%}
+Lecturer line for a lecture or practical.
+include.people is the lecturer list from front matter, each entry with a name and a url.
+{%- endcomment -%}
+{%- assign people = include.people -%}
+{%- if people and people.size > 0 -%}
+<p><b>{% if people.size > 1 %}Lecturers{% else %}Lecturer{% endif %}</b>: {% for person in people %}{% include listperson.html %}{% endfor %}</p>
+{%- endif -%}

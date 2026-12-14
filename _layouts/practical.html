@@ -30,12 +30,7 @@ layout: page
     <div class="container">
     {% include talklinks.html %}
     {% include material-links.html %}
-    <div id="authors">
-      {% assign lastone = page.author | last %}
-      {% for person in page.author %}
-      {% include listfullperson.html %}
-      {% endfor %}
-    </div>
+    {% include lecturer-line.html people=page.lecturer %}
     
     {% if page.tagline %}
     <p><b>{{ page.tagline }}</b> </p>

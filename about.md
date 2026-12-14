@@ -4,6 +4,7 @@ title: About
 permalink: /about/
 ---
 
+**Principal lecturers:** [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/), [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)  
 **Taken by:** MPhil ACS, Part III  
 **Code:** L174  
 **Term:** Lent  
@@ -13,6 +14,14 @@ permalink: /about/
 **Prerequisites:** Good programming skills in at least one programming language, knowledge of software development methodologies (e.g. Agile), software engineering, and fundamentals of artificial intelligence.
 
 Course page of the department: [L174 AI-Augmented Software Engineering](https://www.cl.cam.ac.uk/teaching/2627/L174/)
+
+## Lecturers
+
+- [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/)
+- [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79)
+- [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)
+
+Dr Jasmin JAHIĆ teaches weeks 1 to 4 and Dr Christian Cabrera Jojoa teaches weeks 5 to 7. Both run the project presentations in week 8.
 
 ## Aims
 
