@@ -1,0 +1,13 @@
+{% comment %}
+Material links for a lecture or practical.
+slides and notebook hold a path inside this repo (for example slides/05-mas-deployment.pdf)
+or a full URL. Any file format works, so material supplied as is can be linked directly.
+The IEI style keys reveal, pptx, pdfslides and ipynb still work through talklinks.
+{% endcomment %}
+{% if page.slides or page.notebook %}
+<p>
+{% if page.slides %}{% assign s = page.slides %}{% unless s contains "://" %}{% assign s = s | prepend: "/" | relative_url %}{% endunless %}<a href="{{ s }}" target="_blank" rel="noopener noreferrer">Slides</a>{% endif %}
+{% if page.slides and page.notebook %} &nbsp;|&nbsp; {% endif %}
+{% if page.notebook %}{% assign n = page.notebook %}{% unless n contains "://" %}{% assign n = n | prepend: "/" | relative_url %}{% endunless %}<a href="{{ n }}" target="_blank" rel="noopener noreferrer">Notebook</a>{% endif %}
+</p>
+{% endif %}

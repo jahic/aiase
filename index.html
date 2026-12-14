@@ -1,0 +1,46 @@
+---
+layout: lecture-home
+title: L174 AI Augmented Software Engineering
+---
+
+<div class="notice">
+<p>Equip students with a multidisciplinary set of skills for transforming the software development life cycle (SDLC) using the latest AI advances.</p>
+</div>
+
+<p>L174, Lent 2027. Eight Fridays, 22 January to 12 March, lecture 09:00-09:55 and practical 10:00-10:55. ACS MPhil / Part III.</p>
+
+<p>The course develops students' abilities to recognise opportunities where AI is potentially beneficial, providing empirical evidence on how to transform the SDLC with the help of AI. Part of the practical work focuses on establishing AI-enabled approaches, including multi-agent systems, for managing the systems engineering pipeline.</p>
+
+<h3>Lectures</h3>
+
+<p>Eight sessions, each with a lecture and a supervised practical. Slides and notebooks are on the <a href="{{ "/lectures/" | relative_url }}">lectures</a> page.</p>
+
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>Practical</th></tr>
+</thead>
+<tbody>
+{% assign lectures_sorted = site.lectures | sort: "week" %}
+{% assign practicals_sorted = site.practicals | sort: "week" %}
+{% for lecture in lectures_sorted %}
+<tr>
+  <td>{{ lecture.week }}</td>
+  <td>{{ lecture.date | date: "%-d %b" }}</td>
+  <td><a href="{{ lecture.url | relative_url }}">{{ lecture.title }}</a></td>
+  <td>{% for p in practicals_sorted %}{% if p.week == lecture.week %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}{% endfor %}{% if lecture.week == 8 %}Project presentations{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+
+<h3>Practicals</h3>
+
+<p>Practical sessions are implementation-oriented. Groups work on a scoped software project and apply the AI-enabled methods introduced in the lectures. Briefs are listed on the <a href="{{ "/practicals/" | relative_url }}">practicals</a> page.</p>
+
+<h3>Assessment</h3>
+
+<p>Group work (80%) and an individual reflective diary (20%). Details are on the <a href="{{ "/assessment/" | relative_url }}">assessment</a> page.</p>
+
+<h3>About</h3>
+
+<p>Prerequisites, aims, learning outcomes, syllabus and reading list: <a href="{{ "/about/" | relative_url }}">about the module</a>.</p>

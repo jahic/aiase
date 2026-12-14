@@ -1,0 +1,73 @@
+title: L174 AI Augmented Software Engineering
+description: >
+  Equip students with a multidisciplinary set of skills for transforming the software development life cycle (SDLC) using the latest AI advances.
+baseurl: "/aiase"
+url: "https://mlatcl.github.io"
+
+github_username: mlatcl
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+colab: https://colab.research.google.com
+nbviewer: https://nbviewer.jupyter.org
+
+slidesdir: slides
+reveal:
+  width: 512
+  height: 384
+youtube:
+  width: 512
+  height: 384
+
+# Collections
+collections:
+  lectures:
+    permalink: /lectures/:title:output_ext
+    output: true
+    sort_by: week
+  practicals:
+    permalink: /practicals/:title:output_ext
+    output: true
+    sort_by: week
+    directory: _practicals
+
+# GitHub integration
+ghub:
+  edit: true
+  repository: aiase
+
+# Build future-dated pages. The lookahead is long so every session is listed
+# while the course is in draft.
+future: true
+lookahead_days: 3650
+
+# Build settings
+plugins:
+- jekyll-feed
+- jekyll-seo-tag
+- jekyll-remote-theme
+- jekyll-paginate-v2
+
+sass:
+  sass_dir: _sass
+
+# Use the ML@CL Jekyll theme
+remote_theme: mlatcl/jekyll-theme
+twitter_svg: ./assets/images/social-tw.svg
+facebook_svg: ./assets/images/social-fb.svg
+instagram_svg: ./assets/images/social-in.svg
+image_root: ./assets/images/
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .sass-cache/
+  - .jekyll-cache/
+  - node_modules
+  - vendor
+  - .git
+  - .github
+  - .DS_Store
