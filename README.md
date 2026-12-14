@@ -1,6 +1,6 @@
 # AI Augmented Software Engineering
 
-**Principal lecturers:** [Prof Neil Lawrence](https://inverseprobability.com/), [Dr Christian Cabrera Jojoa](https://cabrerac.github.io/), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)
+**Principal lecturers:** [Prof Neil Lawrence](https://inverseprobability.com/), [Dr Christian Cabrera-Jojoa](https://cabrerac.github.io/), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)
 **Taken by:** MPhil ACS, Part III
 **Code:** L174
 **Term:** Lent

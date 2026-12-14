@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-**Principal lecturers:** [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/), [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)  
+**Principal lecturers:** [Prof Neil Lawrence](https://inverseprobability.com), [Dr Christian Cabrera-Jojoa](https://cabrerac.github.io), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)  
 **Taken by:** MPhil ACS, Part III  
 **Code:** L174  
 **Term:** Lent  
@@ -17,11 +17,11 @@ Course page of the department: [L174 AI-Augmented Software Engineering](https://
 
 ## Lecturers
 
-- [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/)
-- [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79)
+- [Prof Neil Lawrence](https://inverseprobability.com)
+- [Dr Christian Cabrera-Jojoa](https://cabrerac.github.io)
 - [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)
 
-Dr Jasmin JAHIĆ teaches weeks 1 to 4 and Dr Christian Cabrera Jojoa teaches weeks 5 to 7. Both run the project presentations in week 8.
+Dr Jasmin JAHIĆ teaches weeks 1 to 4 and Dr Christian Cabrera-Jojoa teaches weeks 5 to 7. Both run the project presentations in week 8.
 
 ## Aims
 
