@@ -1,12 +1,12 @@
 # AI Augmented Software Engineering
 
-**Principal lecturers:** [Prof Neil Lawrence](https://www.cl.cam.ac.uk/~ndl21/), [Dr Christian Cabrera Jojoa](https://www.cst.cam.ac.uk/people/chc79), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)  
-**Taken by:** MPhil ACS, Part III  
-**Code:** L174  
-**Term:** Lent  
-**Hours:** 16 (8 x 1hr lectures + 8 hrs supervised practicals)  
-**When:** Fridays, lecture 09:00-09:55 and practical 10:00-10:55, 22 January - 12 March 2027  
-**Class limit:** max. 20 students  
+**Principal lecturers:** [Prof Neil Lawrence](https://inverseprobability.com/), [Dr Christian Cabrera Jojoa](https://cabrerac.github.io/), [Dr Jasmin JAHIĆ](https://www.cl.cam.ac.uk/~jj542/)
+**Taken by:** MPhil ACS, Part III
+**Code:** L174
+**Term:** Lent
+**Hours:** 16 (8 x 1hr lectures + 8 hrs supervised practicals)
+**When:** Fridays, lecture 09:00-09:55 and practical 10:00-10:55, 22 January - 12 March 2027
+**Class limit:** max. 20 students
 **Prerequisites:** Good programming skills in at least one programming language, knowledge of software development methodologies (e.g. Agile), software engineering, and fundamentals of artificial intelligence.
 
 ## Aims
@@ -70,7 +70,7 @@ Students submit an engineering pipeline and supporting artefacts (for example, c
 
 ### Individual Work (20%)
 
-At the end of the course, students submit their reflective diary. The diary shall comprise individual answers with respect to the taught lecture concepts. Assessment emphasises critical thinking, the ability to generalise and abstract, and drawing conclusions based on data derived from experiments. The diary shall also include a self-assessment in terms of group contributions. 
+At the end of the course, students submit their reflective diary. The diary shall comprise individual answers with respect to the taught lecture concepts. Assessment emphasises critical thinking, the ability to generalise and abstract, and drawing conclusions based on data derived from experiments. The diary shall also include a self-assessment in terms of group contributions.
 
 ## Recommended reading
 
